@@ -4,8 +4,6 @@ Jack Chiang — December 9, 2026 — Preliminary research preprint, version 1.1.
 
 Not peer reviewed. © 2026 Jack Chiang. Licensed under CC BY 4.0.
 
-Research repository: https://github.com/Doggo3/context-collapse
-
 ## Abstract
 
 Language models can receive contradictory information even when correct records remain available. We evaluate factual retrieval under progressively corrupted working records and compare two additional-context interventions. Across V5 and V6, 12,100 main-evaluation predictions were recorded for Qwen 2.5 3B, Qwen 2.5 7B and SmolLM2 1.7B. In V6, Qwen 7B accuracy declined from 99.0% to 49.0% under full working-record contamination, then reached 97.5% when correct records were appended as an authoritative audit. Repeating contaminated records yielded 55.5%. Results at 50% contamination were consistent across two datasets generated with different seeds. The findings establish degradation and recovery within a synthetic forced-choice retrieval benchmark, not a universal collapse threshold or a causal effect of authority labeling alone.
