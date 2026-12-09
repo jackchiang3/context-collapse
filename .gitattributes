@@ -1,0 +1,12 @@
+# Preserve original research artifact bytes across platforms.
+/data/** -text
+/results/** -text
+/figures/** -text
+/manuscript/** -text
+/notebooks/** -text
+/provenance/README.original.md -text
+/scripts/audit_original.py -text
+*.pdf binary
+*.png binary
+*.zip binary
+/results/*.csv whitespace=cr-at-eol
