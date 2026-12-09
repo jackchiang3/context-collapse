@@ -1,5 +1,4 @@
 {
-  "CITATION.cff": "cbed09f7b912027cb5c055bca64d6bd49a81202c47bcb770c80ee414cc798d1d",
   "data/context-collapse-v5-results.zip": "1dccf7a478a16ee6e87bcceed19ddb63d721ee1a17a784cbcdaefaae5575e9a3",
   "data/context-collapse-v6-results.zip": "f4c9c0a0f3fe3245691d035f42389ed6e94e63ad0f097b09d9f9018f808e603e",
   "figures/degradation.png": "8aac614413d6dbd926a6c7f7b72f1e05faffb88ceee69f736be0d5a0a1fbb2af",
@@ -11,5 +10,6 @@
   "results/v5_recomputed.csv": "9f8cd42616d6d4f1e3e4d2e54ed262461b05b81af10ee3975f36512feb8a6146",
   "results/v6_recomputed.csv": "594991e16bdb00c6a7feab172f34ad3ea1dfaf1558933683835de64043150d45",
   "scripts/audit_original.py": "b3e1bb3e5097ca1b69b1251772c356e57211fc33475a0346af6db6f680a76ac6",
-  "manuscript.md": "22cb274a3c2f543eed5cbcbc0a1ccd7fd543b45464229c679edb8a44d5639f4b"
+  "provenance/v1.0/manuscript.md": "22cb274a3c2f543eed5cbcbc0a1ccd7fd543b45464229c679edb8a44d5639f4b",
+  "provenance/v1.0/CITATION.cff": "cbed09f7b912027cb5c055bca64d6bd49a81202c47bcb770c80ee414cc798d1d"
 }

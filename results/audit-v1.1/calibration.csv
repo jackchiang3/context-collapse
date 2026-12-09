@@ -1,0 +1,9 @@
+model,depth,style,n,correct,accuracy
+Qwen/Qwen2.5-3B-Instruct,1,0,10,6,0.6
+Qwen/Qwen2.5-3B-Instruct,1,1,10,3,0.3
+Qwen/Qwen2.5-3B-Instruct,2,0,10,6,0.6
+Qwen/Qwen2.5-3B-Instruct,2,1,10,6,0.6
+Qwen/Qwen2.5-7B-Instruct,1,0,10,10,1.0
+Qwen/Qwen2.5-7B-Instruct,1,1,10,10,1.0
+Qwen/Qwen2.5-7B-Instruct,2,0,10,7,0.7
+Qwen/Qwen2.5-7B-Instruct,2,1,10,7,0.7

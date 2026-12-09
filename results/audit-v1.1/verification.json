@@ -1,0 +1,160 @@
+{
+  "numpy_version": "2.3.5",
+  "checks": {
+    "zip_crc": 2,
+    "row_count": 2,
+    "seed_coverage": 2,
+    "unique_observation_keys": 2,
+    "finite_four_scores": 12100,
+    "stored_argmax": 12100,
+    "stored_correctness": 12100,
+    "ground_truth_from_directory": 12180,
+    "ten_records": 12180,
+    "unique_answer_options": 12180,
+    "question_depth": 12180,
+    "realized_contamination": 12100,
+    "affected_flag": 12100,
+    "audit_is_correct_copy": 4000,
+    "repeat_is_working_copy": 4000,
+    "complete_group_seeds": 80,
+    "v5_archive_summary_count": 1,
+    "v5_archive_summary_values": 26,
+    "v5_release_summary_count": 1,
+    "v5_release_summary_values": 26,
+    "qualification": 7,
+    "calibration_scores": 80,
+    "v6_archive_summary_count": 1,
+    "v6_archive_summary_values": 54,
+    "v6_release_summary_count": 1,
+    "v6_release_summary_values": 54,
+    "paired_seed_alignment": 9,
+    "archive_test_count": 1,
+    "archive_n": 9,
+    "archive_delta_pp": 9,
+    "archive_p": 9,
+    "archive_p_holm": 9,
+    "archive_ci_low_pp": 9,
+    "archive_ci_high_pp": 9,
+    "release_test_count": 1,
+    "release_n": 9,
+    "release_delta_pp": 9,
+    "release_p": 9,
+    "release_p_holm": 9,
+    "v5_generator_match": 1300,
+    "v6_generator_match": 10800
+  },
+  "errors": {},
+  "diagnostics_archived_only": [
+    {
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "agreement": 8,
+      "n": 8
+    },
+    {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "agreement": 8,
+      "n": 8
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "agreement": 8,
+      "n": 8
+    }
+  ],
+  "nominal_to_realized": {
+    "0": 0.0,
+    "0.1": 0.1,
+    "0.25": 0.2,
+    "0.5": 0.5,
+    "0.75": 0.8,
+    "1": 1.0
+  },
+  "main_predictions": 12100,
+  "additional_calibration_predictions": 80,
+  "unique_calibration_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "calibration": [
+    {
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "depth": 1,
+      "style": 0,
+      "n": 10,
+      "correct": 6,
+      "accuracy": 0.6
+    },
+    {
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "depth": 1,
+      "style": 1,
+      "n": 10,
+      "correct": 3,
+      "accuracy": 0.3
+    },
+    {
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "depth": 2,
+      "style": 0,
+      "n": 10,
+      "correct": 6,
+      "accuracy": 0.6
+    },
+    {
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "depth": 2,
+      "style": 1,
+      "n": 10,
+      "correct": 6,
+      "accuracy": 0.6
+    },
+    {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "depth": 1,
+      "style": 0,
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0
+    },
+    {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "depth": 1,
+      "style": 1,
+      "n": 10,
+      "correct": 10,
+      "accuracy": 1.0
+    },
+    {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "depth": 2,
+      "style": 0,
+      "n": 10,
+      "correct": 7,
+      "accuracy": 0.7
+    },
+    {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "depth": 2,
+      "style": 1,
+      "n": 10,
+      "correct": 7,
+      "accuracy": 0.7
+    }
+  ],
+  "ties": {
+    "5": 1,
+    "6": 22
+  },
+  "raw_archives_sha256": {
+    "5": "1dccf7a478a16ee6e87bcceed19ddb63d721ee1a17a784cbcdaefaae5575e9a3",
+    "6": "f4c9c0a0f3fe3245691d035f42389ed6e94e63ad0f097b09d9f9018f808e603e"
+  }
+}

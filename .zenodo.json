@@ -1,0 +1,14 @@
+{
+  "title": "Context Contamination and Authoritative Recovery in Large Language Models",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [{"name": "Chiang, Jack"}],
+  "description": "<p>Preliminary research preprint, version 1.1.0; not peer reviewed. A synthetic forced-choice factual-retrieval benchmark studies conflicting working records and recovery through appended verified records across 12,100 main-evaluation predictions. Original V5/V6 archives are preserved. The release includes a revised manuscript, figures, code, and independent offline verification of accuracy, paired exact tests and bootstrap confidence intervals.</p><p>The audit intervention changes factual content, authority wording and placement together. No universal collapse threshold or isolated authority-label effect is established. Historical model revisions, complete dependency versions and the V5 inference notebook are unavailable; archived-data verification is reproducible, historical model inference is not fully reproducible.</p>",
+  "publication_date": "2026-12-09",
+  "version": "1.1.0",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["large language models", "knowledge conflict", "context contamination", "factual retrieval", "reproducibility"],
+  "related_identifiers": [{"identifier": "https://github.com/Doggo3/context-collapse", "relation": "isSupplementedBy", "scheme": "url"}],
+  "notes": "Research paper, figures and data: CC BY 4.0. Software and notebook code: MIT; see LICENSE.md for scope. AI assistance is disclosed in the manuscript. No DOI has been assigned. This file prepares GitHub integration metadata; it does not create a Zenodo record."
+}

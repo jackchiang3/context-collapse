@@ -10,3 +10,4 @@
 *.png binary
 *.zip binary
 /results/*.csv whitespace=cr-at-eol
+/results/**/*.csv -text whitespace=cr-at-eol

@@ -1,8 +1,26 @@
 cff-version: 1.2.0
-message: "If you use this benchmark, please cite the accompanying preliminary manuscript."
-title: "Context Contamination and Authoritative Recovery in Large Language Models"
+message: "Please cite the preliminary research preprint below; cite the repository version when reusing code or data."
+title: "Context Collapse research repository"
 authors:
   - family-names: Chiang
     given-names: Jack
-version: 1.0.0
+version: 1.1.0
+date-released: '2026-12-09'
 type: software
+repository-code: 'https://github.com/Doggo3/context-collapse'
+url: 'https://github.com/Doggo3/context-collapse'
+license:
+  - MIT
+  - CC-BY-4.0
+preferred-citation:
+  type: generic
+  title: "Context Contamination and Authoritative Recovery in Large Language Models"
+  authors:
+    - family-names: Chiang
+      given-names: Jack
+  year: 2026
+  month: 12
+  version: 1.1.0
+  date-published: '2026-12-09'
+  url: 'https://github.com/Doggo3/context-collapse/blob/main/manuscript/Context_Collapse_Preprint_v1.1.pdf'
+  notes: "Preliminary research preprint; not peer reviewed. No DOI assigned."
